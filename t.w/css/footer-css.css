@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: white;
+  padding: 20px;
+}
+
+.b1,
+.b2,
+.b3,
+.b4 {
+  width: 500px;
+  height: 500px;
+  margin: 10px;
+}
+.b2:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+.b3:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+.b1:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+.b4:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+nav {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+}
+.footer-nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+.footer-nav li {
+  margin: 0 15px;
+}
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+.footer-nav a:hover {
+  text-decoration: underline;
+}
+.footer-nav p {
+  color: white;
+  text-align: center;
+}
+.img-galary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.img-galary-item img {
+  width: 60px;
+}
+.img-galary-item img:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+.b3 p:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+.b3 p {
+  text-align: center;
+}
+svg {
+  width: 20px;
+  height: 20px;
+  color: transparent;
+}
+.social-media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+p {
+  text-align: center;
+}

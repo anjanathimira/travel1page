@@ -1,0 +1,42 @@
+nav {
+  overflow: hidden;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-right: 20px;
+  margin-left: 40px;
+}
+
+nav a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav a:hover {
+  background-color: #111;
+  scale: 1.05;
+  transition: background-color 0.3s ease, scale 0.3s ease;
+  box-shadow: #111 0px 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.2em;
+  font-family: fas fa-book-journal-whills;
+}
+ul li {
+  font-family: fas fa-building-user;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #000000;
+}

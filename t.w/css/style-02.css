@@ -1,0 +1,110 @@
+.card-img-overlay,
+h5,
+p {
+  text-align: center;
+}
+.card-img-overlay {
+  margin-top: 350px;
+}
+
+iframe {
+  width: 1000px;
+  height: 500px;
+  border-radius: 10px;
+}
+.youtube-video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+/* From Uiverse.io by satyamchaudharydev */
+.card1 {
+  --bg: #f7f7f8;
+  --hover-bg: #ffe5f4;
+  --hover-text: #e50087;
+  max-width: 23ch;
+  text-align: center;
+  background: var(--bg);
+  padding: 1.5em;
+  padding-block: 1.8em;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s cubic-bezier(0.6, 0.4, 0, 1), transform 0.15s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  color: black;
+}
+
+.card__body {
+  color: #464853;
+  line-height: 1.5em;
+  font-size: 1em;
+  font-family: fab fa-apple-pay;
+}
+
+.card1 > :not(span) {
+  transition: 0.3s cubic-bezier(0.6, 0.4, 0, 1);
+}
+
+.card1 > strong {
+  display: block;
+  font-size: 1.4rem;
+  letter-spacing: -0.035em;
+}
+
+.card1 span {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--hover-text);
+  border-radius: 5px;
+  font-weight: bold;
+  top: 100%;
+  transition: all 0.3s cubic-bezier(0.6, 0.4, 0, 1);
+}
+
+.card1:hover span {
+  top: 0;
+  font-size: 1.2em;
+}
+
+.card1:hover {
+  background: var(--hover-bg);
+  scale: 1.05;
+  transform: translateY(-10px);
+}
+
+.card1:hover > div,
+.card1:hover > strong {
+  opacity: 0;
+}
+.bu1 {
+  background-color: #2ba1c5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.bu1 a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.main-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 60px;
+}
