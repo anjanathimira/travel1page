@@ -1,0 +1,190 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url(../imges/tgr.jpg);
+  image-rendering: blur(10px);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 20px;
+  gap: 20px;
+  height: 500px;
+}
+.b1,
+.b2,
+.b3,
+.b4 {
+  width: 500px;
+  height: 500px;
+  margin: 10px;
+}
+.b2:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+.b3:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+.b1:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+.b4:hover {
+  background-color: #000000;
+  transition: background-color 0.3s ease;
+}
+
+.footer-nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+.footer-nav li {
+  margin: 0 15px;
+}
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+.footer-nav a:hover {
+  text-decoration: underline;
+}
+.footer-nav p {
+  color: white;
+  text-align: center;
+}
+.img-galary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.img-galary-item img {
+  width: 60px;
+}
+.img-galary-item img:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+.b3 p:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+.b3 p {
+  text-align: center;
+}
+svg {
+  width: 20px;
+  height: 20px;
+  color: transparent;
+}
+.social-media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+p {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 17px;
+  color: rgb(255, 255, 255);
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(248, 233, 24);
+}
+h2:hover {
+  color: rgb(104, 188, 243);
+  transition: color 0.3s ease;
+}
+p:hover {
+  color: rgb(114, 216, 47);
+  transition: color 0.3s ease;
+}
+/* From Uiverse.io by stlyash */
+.redes {
+  width: 80px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.redes a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+  transition: all 0.2s ease-in-out;
+}
+
+.redes a svg {
+  width: 30px;
+  fill: #ffffff;
+}
+
+.redes .discord {
+  background-color: rgb(0, 60, 255);
+  border-radius: 0 0 10px 0;
+}
+
+.redes .instagram {
+  background: linear-gradient(45deg, #833ab4, #fd1d1d, #f56040);
+  border-radius: 0 10px 0 0;
+}
+
+.redes .github {
+  background-color: rgb(24, 22, 22);
+}
+
+.redes .twitter {
+  background-color: #000000;
+}
+
+.redes .facebook {
+  background-color: #006aff;
+}
+
+.redes a:hover {
+  width: 130%;
+  border-radius: 0 10px 10px 0;
+}
+p.footer-bottam {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+p.footer-bottom-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: rgb(0, 0, 0);
+  transition: color 0.3s ease;
+}
+p.footer-bottom-text:hover {
+  color: rgb(100, 100, 100);
+  transition: color 0.3s ease;
+}

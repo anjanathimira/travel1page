@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/Destionation1.css" />
+    <link rel="stylesheet" href="./css/variants.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/nave-bar.css" />
+    <link rel="stylesheet" href="./css/footer-css.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.6.5/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <script>
+      function filter() {
+        const input = document.getElementById("input");
+        const button = document.getElementById("button");
+        const p = document.getElementById("p");
+        p.innerHTML = input.value;
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@12.16.0/+esm"></script>
+    <script src="https://cdn.jsdelivr.net/npm/preline@1.0.0/dist/preline.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <nav
+        class="dark:bg-gray-900 border-gray-200 px-4 lg:px-6 py-2.5 dark:bg-gray-800"
+      >
+        <div
+          class="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl"
+        >
+          <div class="logo"></div>
+          <div class="flex items-center lg:order-2">
+            <a
+              id="log"
+              href="#"
+              class="text-gray-800 dark:text-white hover:bg-gray-50 focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 dark:hover:bg-gray-700 focus:outline-none dark:focus:ring-gray-800"
+              >Log in</a
+            >
+            <a
+              href="#"
+              id="start"
+              class="text-white bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300 font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 dark:bg-primary-600 dark:hover:bg-primary-700 focus:outline-none dark:focus:ring-primary-800"
+              >Get started</a
+            >
+            <button
+              data-collapse-toggle="mobile-menu-2"
+              type="button"
+              class="inline-flex items-center p-2 ml-1 text-sm text-gray-500 rounded-lg lg:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+              aria-controls="mobile-menu-2"
+              aria-expanded="false"
+            >
+              <span class="sr-only">Open main menu</span>
+              <svg
+                class="w-6 h-6"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+              <svg
+                class="hidden w-6 h-6"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div
+            class="hidden justify-between items-center w-full lg:flex lg:w-auto lg:order-1"
+            id="mobile-menu-2"
+          >
+            <ul
+              class="flex flex-col mt-4 font-medium lg:flex-row lg:space-x-8 lg:mt-0"
+            >
+              <li>
+                <a
+                  href="./index.html"
+                  class="block py-2 pr-4 pl-3 text-gray-700 border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 dark:text-gray-400 lg:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white lg:dark:hover:bg-transparent dark:border-gray-700"
+                  aria-current="page"
+                  >HOME</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./index-02.html"
+                  class="block py-2 pr-4 pl-3 text-gray-700 border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 dark:text-gray-400 lg:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white lg:dark:hover:bg-transparent dark:border-gray-700"
+                  >SAIT MAP</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./Destination1(Frame).html"
+                  class="block py-2 pr-4 pl-3 text-gray-700 border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 dark:text-gray-400 lg:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white lg:dark:hover:bg-transparent dark:border-gray-700"
+                  >DESTINATION</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./contactpage.html"
+                  class="block py-2 pr-4 pl-3 text-gray-700 border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 dark:text-gray-400 lg:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white lg:dark:hover:bg-transparent dark:border-gray-700"
+                  >CONTACT</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./tourism-news.html"
+                  class="block py-2 pr-4 pl-3 text-gray-700 border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 lg:hover:text-primary-700 lg:p-0 dark:text-gray-400 lg:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white lg:dark:hover:bg-transparent dark:border-gray-700"
+                  >NEWS</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <div
+      style="margin-top: 100px"
+      class="max-w-[85rem] mx-auto px-4 sm:px-6 lg:px-8"
+    >
+      <!-- Grid -->
+      <div class="grid md:grid-cols-2 gap-4 md:gap-8 xl:gap-20 md:items-center">
+        <div>
+          <h1
+            class="block text-3xl font-bold text-gray-800 sm:text-4xl lg:text-6xl lg:leading-tight dark:text-white"
+          >
+            Start your journey with
+            <span class="text-blue-600"
+              >人気の場所<br />
+              <h5>Popular places</h5></span
+            >
+          </h1>
+          <p class="mt-3 text-lg text-gray-800 dark:text-neutral-400">
+            美しい黄金色のビーチと青い海で知られ、緑豊かな丘陵や豊かなジャングル、そして食欲をそそる料理、親しみやすい地元の人々、魅力的な物語で愛されるスリランカは、その海岸に足を踏み入れたすべての人々の心を掴んでいます。一人旅でも、パートナーや家族、友人と一緒でも、完璧な目的地です!
+          </p>
+          <br /><br /><br />
+          <!-- Buttons -->
+          <button type="button" id="b1">get started</button>
+          <button type="button" id="b2">Learn more</button>
+          <!-- End Buttons -->
+
+          <!-- Review -->
+          <div class="mt-6 lg:mt-10 grid grid-cols-2 gap-x-5">
+            <!-- Review -->
+            <div class="py-5">
+              <div class="flex gap-x-1"></div>
+
+              <div class="mt-5">
+                <!-- Star -->
+                <svg
+                  class="h-auto w-16 text-gray-800 dark:text-white"
+                  width="80"
+                  height="27"
+                  viewBox="0 0 80 27"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20.558 9.74046H11.576V12.3752H17.9632C17.6438 16.0878 14.5301 17.7245 11.6159 17.7245C7.86341 17.7245 4.58995 14.7704 4.58995 10.6586C4.58995 6.62669 7.70373 3.51291 11.6159 3.51291C14.6498 3.51291 16.4063 5.42908 16.4063 5.42908L18.2426 3.51291C18.2426 3.51291 15.8474 0.878184 11.4961 0.878184C5.94724 0.838264 1.67578 5.50892 1.67578 10.5788C1.67578 15.5289 5.70772 20.3592 11.6558 20.3592C16.8854 20.3592 20.7177 16.8063 20.7177 11.4969C20.7177 10.3792 20.558 9.74046 20.558 9.74046Z"
+                    fill="currentColor"
+                  />
+                  <path
+                    d="M27.8621 7.78442C24.1894 7.78442 21.5547 10.6587 21.5547 14.012C21.5547 17.4451 24.1096 20.3593 27.9419 20.3593C31.415 20.3593 34.2094 17.7645 34.2094 14.0918C34.1695 9.94011 30.896 7.78442 27.8621 7.78442ZM27.902 10.2994C29.6984 10.2994 31.415 11.7764 31.415 14.0918C31.415 16.4072 29.7383 17.8842 27.902 17.8842C25.906 17.8842 24.3491 16.2874 24.3491 14.0519C24.3092 11.8962 25.8661 10.2994 27.902 10.2994Z"
+                    fill="currentColor"
+                  />
+                  <path
+                    d="M41.5964 7.78442C37.9238 7.78442 35.2891 10.6587 35.2891 14.012C35.2891 17.4451 37.844 20.3593 41.6763 20.3593C45.1493 20.3593 47.9438 17.7645 47.9438 14.0918C47.9038 9.94011 44.6304 7.78442 41.5964 7.78442ZM41.6364 10.2994C43.4328 10.2994 45.1493 11.7764 45.1493 14.0918C45.1493 16.4072 43.4727 17.8842 41.6364 17.8842C39.6404 17.8842 38.0835 16.2874 38.0835 14.0519C38.0436 11.8962 39.6004 10.2994 41.6364 10.2994Z"
+                    fill="currentColor"
+                  />
+                  <path
+                    d="M55.0475 7.82434C51.6543 7.82434 49.0195 10.7784 49.0195 14.0918C49.0195 17.8443 52.0934 20.3992 54.9676 20.3992C56.764 20.3992 57.6822 19.7205 58.4407 18.8822V20.1198C58.4407 22.2754 57.1233 23.5928 55.1273 23.5928C53.2111 23.5928 52.2531 22.1557 51.8938 21.3573L49.4587 22.3553C50.297 24.1517 52.0135 26.0279 55.0874 26.0279C58.4407 26.0279 60.9956 23.9122 60.9956 19.481V8.18362H58.3608V9.26147C57.6423 8.38322 56.5245 7.82434 55.0475 7.82434ZM55.287 10.2994C56.9237 10.2994 58.6403 11.7365 58.6403 14.1317C58.6403 16.6068 56.9636 17.9241 55.2471 17.9241C53.4507 17.9241 51.774 16.4471 51.774 14.1716C51.8139 11.6966 53.5305 10.2994 55.287 10.2994Z"
+                    fill="currentColor"
+                  />
+                  <path
+                    d="M72.8136 7.78442C69.62 7.78442 66.9453 10.2994 66.9453 14.0519C66.9453 18.004 69.9393 20.3593 73.093 20.3593C75.7278 20.3593 77.4044 18.8822 78.3625 17.6048L76.1669 16.1277C75.608 17.006 74.6499 17.8443 73.093 17.8443C71.3365 17.8443 70.5381 16.8862 70.0192 15.9281L78.4423 12.4152L78.0032 11.3772C77.1649 9.46107 75.2886 7.78442 72.8136 7.78442ZM72.8934 10.2196C74.0511 10.2196 74.8495 10.8184 75.2487 11.5768L69.6599 13.9321C69.3405 12.0958 71.097 10.2196 72.8934 10.2196Z"
+                    fill="currentColor"
+                  />
+                  <path
+                    d="M62.9531 19.9999H65.7076V1.47693H62.9531V19.9999Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <!-- End Star -->
+              </div>
+            </div>
+            <!-- End Review -->
+
+            <!-- Review -->
+            <div class="py-5">
+              <div class="flex gap-x-1"></div>
+
+              <div class="mt-5">
+                <!-- Star -->
+                <svg
+                  class="h-auto w-16 text-gray-800 dark:text-white"
+                  width="110"
+                  height="28"
+                  viewBox="0 0 110 28"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M66.6601 8.35107C64.8995 8.35107 63.5167 8.72875 62.1331 9.48265C62.1331 5.4582 62.1331 1.81143 62.2594 0.554199L53.8321 2.06273V2.81736L54.7124 2.94301C55.8433 3.19431 56.2224 3.82257 56.4715 5.33255C56.725 8.35107 56.5979 24.4496 56.4715 27.0912C58.7354 27.5945 61.1257 27.9722 63.5159 27.9722C70.1819 27.9722 74.2064 23.8213 74.2064 17.281C74.2064 12.1249 70.9366 8.35107 66.6601 8.35107ZM63.7672 26.5878C63.2639 26.5878 62.6342 26.5878 62.258 26.4629C62.1316 24.7023 62.0067 17.281 62.1316 10.7413C62.8862 10.4893 63.3888 10.3637 64.0185 10.3637C66.7872 10.3637 68.2965 13.6335 68.2965 17.6572C68.2957 22.6898 66.4088 26.5878 63.7672 26.5878ZM22.1363 1.0568H0V2.18838L1.25796 2.31403C2.89214 2.56533 3.52184 3.57127 3.77242 5.9608C4.15082 10.4886 4.02445 18.6646 3.77242 22.5619C3.52112 24.9522 2.89287 26.0845 1.25796 26.2087L0 26.4615V27.4674H14.2123V26.4615L12.703 26.2087C11.0681 26.0838 10.4392 24.9522 10.1879 22.5619C10.0615 20.9263 9.93583 18.2847 9.93583 15.0156L12.9543 15.1413C14.8413 15.1413 15.7208 16.6505 16.0985 18.7881H17.2308V9.86106H16.0985C15.7201 11.9993 14.8413 13.5078 12.9543 13.5078L9.93655 13.6342C9.93655 9.35773 10.0622 5.33328 10.1886 2.94374H14.59C17.9869 2.94374 19.7475 5.08125 21.0047 8.85513L22.2626 8.47745L22.1363 1.0568Z"
+                    fill="currentColor"
+                  />
+                  <path
+                    d="M29.3053 8.09998C35.5944 8.09998 38.7385 12.3764 38.7385 18.0358C38.7385 23.4439 35.2167 27.9731 28.9276 27.9731C22.6393 27.9731 19.4951 23.6959 19.4951 18.0358C19.4951 12.6277 23.0162 8.09998 29.3053 8.09998ZM28.9276 9.35793C26.1604 9.35793 25.4058 13.1311 25.4058 18.0358C25.4058 22.8149 26.6637 26.7137 29.1796 26.7137C32.0703 26.7137 32.8264 22.9405 32.8264 18.0358C32.8264 13.2567 31.5699 9.35793 28.9276 9.35793ZM75.8403 18.1622C75.8403 13.0054 79.1101 8.09998 85.5248 8.09998C90.8057 8.09998 93.3224 11.9995 93.3224 17.1555H81.6253C81.4989 21.8089 83.7628 25.2051 88.2913 25.2051C90.3038 25.2051 91.3098 24.7033 92.5685 23.8223L93.0703 24.4505C91.8124 26.2111 89.0459 27.9731 85.5248 27.9731C79.8647 27.9724 75.8403 23.9479 75.8403 18.1622ZM81.6253 15.7726L87.5366 15.6463C87.5366 13.1311 87.159 9.35793 85.0214 9.35793C82.8839 9.35793 81.7502 12.8791 81.6253 15.7726ZM108.291 9.10663C106.782 8.47693 104.77 8.09998 102.506 8.09998C97.8538 8.09998 94.9594 10.8665 94.9594 14.137C94.9594 17.4075 97.0955 18.7904 100.118 19.7971C103.261 20.9279 104.142 21.8089 104.142 23.3182C104.142 24.8275 103.01 26.2103 100.997 26.2103C98.6084 26.2103 96.8464 24.8275 95.4635 21.0536L94.5825 21.3063L94.7089 26.84C96.2181 27.4683 98.9846 27.9724 101.375 27.9724C106.28 27.9724 109.425 25.4557 109.425 21.5576C109.425 18.9161 108.041 17.4075 104.771 16.1489C101.249 14.766 99.992 13.8857 99.992 12.2501C99.992 10.6152 101.126 9.48286 102.635 9.48286C104.897 9.48286 106.407 10.8665 107.54 14.2627L108.42 14.0114L108.291 9.10663ZM55.0883 8.6033C52.9508 7.3468 49.1769 7.97433 47.1651 12.5028L47.29 8.1007L38.8642 9.73561V10.4902L39.7444 10.6159C40.8775 10.7423 41.3794 11.3705 41.5057 13.0062C41.757 16.0247 41.6314 21.3078 41.5057 23.9486C41.3794 25.4564 40.8775 26.2111 39.7444 26.3374L38.8642 26.4638V27.4697H50.5606V26.4638L49.0513 26.3374C47.7941 26.2111 47.4164 25.4564 47.29 23.9486C47.0387 21.5584 47.0387 16.7793 47.1651 13.7608C47.7933 12.8798 50.5606 12.1259 53.0757 13.7608L55.0883 8.6033Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <!-- End Star -->
+              </div>
+            </div>
+            <!-- End Review -->
+          </div>
+          <!-- End Review -->
+        </div>
+        <!-- End Col -->
+
+        <div class="relative ms-4">
+          <img
+            class="w-full rounded-md"
+            src="./imges/ChatGPT Image Dec 9, 2025, 10_49_21 AM.png"
+            alt="Hero Image"
+          />
+          <div
+            class="absolute inset-0 -z-1 bg-linear-to-tr from-gray-200 via-white/0 to-white/0 size-full rounded-md mt-4 -mb-4 me-4 -ms-4 lg:mt-6 lg:-mb-6 lg:me-6 lg:-ms-6 dark:from-neutral-800 dark:via-neutral-900/0 dark:to-neutral-900/0"
+          ></div>
+
+          <!-- SVG-->
+          <!-- End SVG-->
+        </div>
+        <!-- End Col -->
+      </div>
+      <!-- End Grid -->
+    </div>
+    <!-- End Hero -->
+    <br /><br />
+    <!-- Stats -->
+    <div class="bg-neutral-900">
+      <div class="max-w-5xl px-4 xl:px-0 py-10 mx-auto">
+        <div class="border border-neutral-800 rounded-xl">
+          <div
+            class="p-4 lg:p-8 bg-linear-to-bl from-neutral-800 via-neutral-900 to-neutral-950 rounded-xl"
+          >
+            <div
+              class="grid grid-cols-1 sm:grid-cols-3 items-center gap-y-20 gap-x-12"
+            >
+              <!-- Stats -->
+              <div
+                class="relative text-center first:before:hidden before:absolute before:-top-full sm:before:top-1/2 before:start-1/2 sm:before:-start-6 before:w-px before:h-20 before:bg-neutral-800 before:rotate-[60deg] sm:before:rotate-12 before:transform sm:before:-translate-y-1/2 before:-translate-x-1/2 sm:before:-translate-x-0 before:mt-3.5 sm:before:mt-0"
+              >
+                <svg
+                  class="shrink-0 size-6 sm:size-8 text-[#ff0] mx-auto"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+                  <path
+                    d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"
+                  />
+                  <path d="m21 3 1 11h-2" />
+                  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+                  <path d="M3 4h8" />
+                </svg>
+                <div class="mt-3 sm:mt-5">
+                  <h3 class="text-lg sm:text-3xl font-semibold text-white">
+                    2,000+
+                  </h3>
+                  <p class="mt-1 text-sm sm:text-base text-neutral-400">
+                    Preline partners
+                  </p>
+                </div>
+              </div>
+              <!-- End Stats -->
+
+              <!-- Stats -->
+              <div
+                class="relative text-center first:before:hidden before:absolute before:-top-full sm:before:top-1/2 before:start-1/2 sm:before:-start-6 before:w-px before:h-20 before:bg-neutral-800 before:rotate-[60deg] sm:before:rotate-12 before:transform sm:before:-translate-y-1/2 before:-translate-x-1/2 sm:before:-translate-x-0 before:mt-3.5 sm:before:mt-0"
+              >
+                <div class="flex justify-center items-center -space-x-5">
+                  <img
+                    class="relative z-2 shrink-0 size-8 rounded-full border-3 border-neutral-800"
+                    src="https://images.unsplash.com/photo-1601935111741-ae98b2b230b0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=facearea&facepad=2&w=320&h=320&q=80"
+                    alt="Avatar"
+                  />
+                  <img
+                    class="relative z-1 shrink-0 size-8 rounded-full border-3 border-neutral-800 -mt-7"
+                    src="https://images.unsplash.com/photo-1570654639102-bdd95efeca7a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=facearea&facepad=2&w=320&h=320&q=80"
+                    alt="Avatar"
+                  />
+                  <img
+                    class="relative shrink-0 size-8 rounded-full border-3 border-neutral-800"
+                    src="https://images.unsplash.com/photo-1679412330254-90cb240038c5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=facearea&facepad=2.5&w=320&h=320&q=80"
+                    alt="Avatar"
+                  />
+                </div>
+                <div class="mt-3 sm:mt-5">
+                  <h3 class="text-lg sm:text-3xl font-semibold text-white">
+                    85%
+                  </h3>
+                  <p class="mt-1 text-sm sm:text-base text-neutral-400">
+                    Happy customers
+                  </p>
+                </div>
+              </div>
+              <!-- End Stats -->
+
+              <!-- Stats -->
+              <div
+                class="relative text-center first:before:hidden before:absolute before:-top-full sm:before:top-1/2 before:start-1/2 sm:before:-start-6 before:w-px before:h-20 before:bg-neutral-800 before:rotate-[60deg] sm:before:rotate-12 before:transform sm:before:-translate-y-1/2 before:-translate-x-1/2 sm:before:-translate-x-0 before:mt-3.5 sm:before:mt-0"
+              >
+                <svg
+                  class="shrink-0 size-6 sm:size-8 text-[#ff0] mx-auto"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17" />
+                  <path
+                    d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"
+                  />
+                  <path d="m2 16 6 6" />
+                  <circle cx="16" cy="9" r="2.9" />
+                  <circle cx="6" cy="5" r="3" />
+                </svg>
+                <div class="mt-3 sm:mt-5">
+                  <h3 class="text-lg sm:text-3xl font-semibold text-white">
+                    $55M+
+                  </h3>
+                  <p class="mt-1 text-sm sm:text-base text-neutral-400">
+                    Ads managed yearly
+                  </p>
+                </div>
+              </div>
+              <!-- End Stats -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Stats -->
+    <br /><br />
+
+    <div class="max-w-[85rem] px-4 py-10 sm:px-6 lg:px-8 lg:py-14 mx-auto">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <div class="space-y-2">
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/ChatGPT Image Dec 9, 2025, 10_49_08 AM.png"
+            alt="Gallery Masonry Image"
+          />
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/ChatGPT Image Dec 9, 2025, 10_49_16 AM.png"
+            alt="Gallery Masonry Image"
+          />
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/ChatGPT Image Dec 9, 2025, 10_53_57 AM.png"
+            alt="Gallery Masonry Image"
+          />
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/field-with-peafowls-it-surrounded-by-trees-grass-sunlight.jpg"
+            alt="Gallery Masonry Image"
+          />
+        </div>
+        <div class="space-y-2">
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/transport-logistics-concept.jpg"
+            alt="Gallery Masonry Image"
+          />
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/photorealistic-scene-wild-elephants.jpg"
+            alt="Gallery Masonry Image"
+          />
+        </div>
+        <div class="space-y-2">
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/aerial-shot-boats-beach-with-palm-trees.jpg"
+            alt="Gallery Masonry Image"
+          />
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/aerial-shot-long-road-surrounded-by-trees-fields.jpg"
+            alt="Gallery Masonry Image"
+          />
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/view-wild-peacock.jpg"
+            alt="Gallery Masonry Image"
+          />
+        </div>
+        <div class="space-y-2">
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/88b02718e21047d8c397a8d97be6055d.jpg"
+            alt="Gallery Masonry Image"
+          />
+          <img
+            class="w-full h-auto object-cover"
+            src="./imges/92b24eb23f778e2f0945f8d459b859f4.jpg"
+            alt="Gallery Masonry Image"
+          />
+        </div>
+      </div>
+    </div>
+    <br /><br />
+
+    <div class="container25">
+      <div class="b1">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_27_11 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">ガレ</h5>
+            ポルトガル人によって建設され、その後オランダとイギリスによって要塞化されたガル砦は、ユネスコの世界遺産であり、旅人に過去の時代の多くの探索物を提供しています。砦の古代の城壁を散策しながら歴史的な記念碑を訪れてみてください。この古く文化的に調和のとれた町は、石畳の通りにカフェ、ビストロ、レストラン、ブティック小売店などが並ぶ、趣のあるヨーロッパの村のようです。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b2">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_28_31 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">ヤラ</h5>
+            ヤラ
+            ヤラはスリランカで2番目に大きな国立公園として最もよく知られています。ヤラ国立公園は緑豊かな森林で、古代文明の遺跡が点在し、人類の歴史と自然を唯一無二に体験できるよう、唯一無二の体験を生み出しています。この地域に固有の野生動物を観察し、古代文明の遺跡を発見できる景観の美しいサファリに出かけましょう。スリランカのワイルドな側面が待っています。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b3">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_29_56 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">エラ</h5>
+            スリランカの丘陵地帯にひっそりと佇む小さな町、エラは大きな峰々に囲まれ、青茶プランテーションや雲霧林に覆われています。丘を歩き、滝の下を泳ぎ、エラの壮大な山の風景を楽しんでください。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b4">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_31_44 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">ハプタレ</h5>
+            ハプタレ
+            ハプタレはスリランカの丘陵地帯の南端に位置する小さな町です。晴れた日には山尾から海岸線が見えますが、他の日は濃い霧が深い緑の山々にまとわりつき、雲に囲まれたような非現実的な体験を与えてくれます。旅の間にハプタレの美しい景色を探検し、その数え切れないほどの魅力を発見しましょう!
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container26">
+      <div class="b1">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_33_33 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">アヌラーダプラ</h5>
+            アヌラーダプラは愛情を込めて「ダゴバの庭園」と呼ばれています。文化三角地帯の中心に位置するこの古代都市は、紀元前4世紀に遡るスリランカの最初の王国として記録されています。この王国の最盛期に仏教が国内の確立された宗教となり、その特徴はジャヤ・スリ・マハー菩提ヤをはじめ、歴史的な町の周囲に点在する他の寺院や遺跡によって示されています。過去の遺跡を散策したり、古代王国を自転車で巡ったりするのもいいでしょう
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b2">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_36_35 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">究極のビーチ・ゲッタウェイ</h5>
+            ミリッサはスリランカ南海岸に位置する海辺の町です。町には国内でも有数のビーチがありますが、ミリッサはサーフィンやシュノーケリングに最適な場所であり、特に国内有数のホエールウォッチングスポットとして最も知られています。スリランカでの休暇中に、陸上と水上の両方でミリッサの宝を発見しましょう。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b3">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_38_40 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">シギリヤ</h5>
+            シギリヤはライオンロックとして知られ、発音はシーギリヤです。この古代の岩の要塞はスリランカ中央州のダンブッラの町に位置しています。歴史的かつ考古学的に重要な場所であり、高さ約180m(590フィート)の巨大な岩柱が支配しています。さらに、ダンブッラへは民間交通機関やコロンボからの鉄道・バスで直接アクセス可能です。
+            古代スリランカの年代記『チュラヴァムサ』によると、この地域は広大な森林でした。周辺地域には現在も森林の名残を見ることができます。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b4">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 27, 2026, 10_42_23 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">ヌワラ・エリヤ</h5>
+            ヌワラエリヤ(「光の都」)はスリランカ中部州に位置し、国内で最も涼しい気温(摂氏10〜21度)を持つ紅茶生産の最も重要な地域とされています。茶園、湖、絵のように美しい風景、歴史的建造物を探索しながら、スリランカのリトルイングランドの優雅さと昔ながらの魅力を発見しましょう。
+            <br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container27">
+      <div class="b1">
+        <div class="card">
+          <img
+            src="./imges/ChatGPT Image Jan 29, 2026, 11_23_51 AM.png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">アルガム</h5>
+            スリランカ東海岸に位置する海辺の町、アルガム湾があります。この町はかつてバティカロア準州の歴史的な集落であり、現在ではサーファーの楽園として人気を集めています。サーフボードを手に取り、アルガム湾を発見しに来てください。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b2">
+        <div class="card">
+          <img src="./imges/unnamed-23.png" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">ポロンナルワ</h5>
+            文化三角地帯の中心にある古代都市ポロンナルワは、島に建てられた2番目の王国です。1056年から首都として定められ、インドからの絶え間ないチョーラ朝の侵入により14世紀に陥落するまで行政の中心地でした。しかし、現在の都市には礼拝所や記念碑、王族の遺物など、多くの遺構が散在しています。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b3">
+        <div class="card">
+          <img
+            src="./imges/istockphoto-1285881901-612x612.jpg"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">キャンディ</h5>
+            キャンディへ旅し、スリランカ最後の君主制王国を探検しましょう。中央高地の豊かな森の山々と広大な茶園に囲まれた賑やかな町。キャンディにはユネスコ世界遺産に登録されている聖なる歯の遺物寺院があります。キャンディ周辺には、ウダワッテ・ケレ森林保護区やペラデニヤ植物園の景色の良い散策から、壮大な文化公演や宗教パレードの鑑賞まで、さまざまなアクティビティや訪れる場所があります。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="b4">
+        <div class="card">
+          <img
+            src="./imges/High-quality scenic1111111 .png"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">トリンコマリー</h5>
+            島の東海岸に位置し、かつて戦略的な海軍拠点だった天然の港のすぐ隣に位置するトリンコマリーの町は、神話的でありながら文書に残る多くの物語に包まれています。この町は、島の東海岸を旅するすべての旅行者にとって、数多くの体験を提供しています。トリンコマリーを訪れて、この街の美しさを発見してください。
+            <br /><br />
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br /><br />
+    <div class="footer">
+      <div class="b1">
+        <h2>Address</h2>
+        <p>colombo 07, Sri Lanka<br /></p>
+        <p>
+          Tel +94 345 67890<br />
+          info@example.com
+        </p>
+        <br />
+        <!-- From Uiverse.io by stlyash -->
+        <div class="redes">
+          <a class="instagram" href="#">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="#ffffff"
+              viewBox="0,0,550,550"
+              width="25px"
+              height="25px"
+              fill-rule="nonzero"
+            >
+              <path
+                d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+              ></path>
+            </svg>
+          </a>
+
+          <a class="twitter" href="#">
+            <svg
+              fill="white"
+              class="svgIcon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="25px"
+              height="25px"
+              viewBox="0 0 564 564"
+            >
+              <path
+                d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+              ></path>
+            </svg>
+          </a>
+
+          <a class="facebook" href="#">
+            <svg
+              class="icon icons8-Facebook-Filled"
+              style="null"
+              viewBox="0 0 50 50"
+              height="25px"
+              width="25px"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M40,0H10C4.486,0,0,4.486,0,10v30c0,5.514,4.486,10,10,10h30c5.514,0,10-4.486,10-10V10C50,4.486,45.514,0,40,0z M39,17h-3 c-2.145,0-3,0.504-3,2v3h6l-1,6h-5v20h-7V28h-3v-6h3v-3c0-4.677,1.581-8,7-8c2.902,0,6,1,6,1V17z"
+              ></path>
+            </svg>
+          </a>
+
+          <a class="github" href="#">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 30 30"
+              width="25px"
+              height="25px"
+              class="github"
+            >
+              <path
+                d="M15,3C8.373,3,3,8.373,3,15c0,5.623,3.872,10.328,9.092,11.63C12.036,26.468,12,26.28,12,26.047v-2.051 c-0.487,0-1.303,0-1.508,0c-0.821,0-1.551-0.353-1.905-1.009c-0.393-0.729-0.461-1.844-1.435-2.526 c-0.289-0.227-0.069-0.486,0.264-0.451c0.615,0.174,1.125,0.596,1.605,1.222c0.478,0.627,0.703,0.769,1.596,0.769 c0.433,0,1.081-0.025,1.691-0.121c0.328-0.833,0.895-1.6,1.588-1.962c-3.996-0.411-5.903-2.399-5.903-5.098 c0-1.162,0.495-2.286,1.336-3.233C9.053,10.647,8.706,8.73,9.435,8c1.798,0,2.885,1.166,3.146,1.481C13.477,9.174,14.461,9,15.495,9 c1.036,0,2.024,0.174,2.922,0.483C18.675,9.17,19.763,8,21.565,8c0.732,0.731,0.381,2.656,0.102,3.594 c0.836,0.945,1.328,2.066,1.328,3.226c0,2.697-1.904,4.684-5.894,5.097C18.199,20.49,19,22.1,19,23.313v2.734 c0,0.104-0.023,0.179-0.035,0.268C23.641,24.676,27,20.236,27,15C27,8.373,21.627,3,15,3z"
+              ></path></svg
+          ></a>
+
+          <a class="discord" href="#"
+            ><svg
+              height="25px"
+              width="25px"
+              viewBox="0 0 48 48"
+              xmlns="http://www.w3.org/2000/svg"
+              class="discord"
+            >
+              <path
+                d="M40,12c0,0-4.585-3.588-10-4l-0.488,0.976C34.408,10.174,36.654,11.891,39,14c-4.045-2.065-8.039-4-15-4s-10.955,1.935-15,4c2.346-2.109,5.018-4.015,9.488-5.024L18,8c-5.681,0.537-10,4-10,4s-5.121,7.425-6,22c5.162,5.953,13,6,13,6l1.639-2.185C13.857,36.848,10.715,35.121,8,32c3.238,2.45,8.125,5,16,5s12.762-2.55,16-5c-2.715,3.121-5.857,4.848-8.639,5.815L33,40c0,0,7.838-0.047,13-6C45.121,19.425,40,12,40,12z M17.5,30c-1.933,0-3.5-1.791-3.5-4c0-2.209,1.567-4,3.5-4s3.5,1.791,3.5,4C21,28.209,19.433,30,17.5,30z M30.5,30c-1.933,0-3.5-1.791-3.5-4c0-2.209,1.567-4,3.5-4s3.5,1.791,3.5,4C34,28.209,32.433,30,30.5,30z"
+              ></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="b2">
+        <h2>Company</h2>
+        <p>About Us<br /></p>
+        <p>Contact Us<br /></p>
+        <p>Privacy Policy<br /></p>
+        <p>Terms and Conditions<br /></p>
+        <p>Blog<br /></p>
+        <p>FAQs<br /></p>
+      </div>
+      <div class="b3">
+        <h2>Popular Destinations</h2>
+        <p>Colombo, Sri Lanka<br /></p>
+        <p>Kandy, Sri Lanka<br /></p>
+        <p>Galle, Sri Lanka<br /></p>
+        <p>Jaffna, Sri Lanka<br /></p>
+      </div>
+      <div class="b4">
+        <h2>Instagram</h2>
+        <div class="img-galary grid grid-cols-3 gap-2 w-100">
+          <div class="img-galary-item">
+            <img
+              src="./imges/photorealistic-scene-wild-elephants (2).jpg"
+              alt="Instagram 1"
+            />
+          </div>
+          <div class="img-galary-item">
+            <img src="./imges/mountains-5842346_640.jpg" alt="Instagram 2" />
+          </div>
+
+          <div class="img-galary-item">
+            <img
+              src="./imges/photorealistic-scene-wild-elephants (1).jpg"
+              alt="Instagram 3"
+            />
+          </div>
+          <div class="img-galary-item">
+            <img src="./imges/mountains-5842346_640.jpg" alt="Instagram 4" />
+          </div>
+          <div class="img-galary-item">
+            <img src="./imges/view-wild-peacock.jpg" alt="Instagram 5" />
+          </div>
+          <div class="img-galary-item">
+            <img src="./imges/mountains-5842346_640.jpg" alt="Instagram 6" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom-text">
+      &copy; 2025. Travel First. All rights reserved.
+    </p>
+  </body>
+</html>

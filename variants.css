@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Preline UI */
+@source "./node_modules/preline/dist/*.js";
+@import "./node_modules/preline/variants.css";
+
+/* Plugins */
+@plugin "@tailwindcss/forms";
+@plugin "tailwindcss/forms";
+@plugin "tailwindcss/line-clamp";
+@plugin "tailwindcss/aspect-ratio";
+@plugin "tailwindcss/typography";
+@plugin "tailwindcss/scrollbar";
+h1 {
+  @apply text-2xl;
+  font-weight: 700;
+}
+h2 {
+  @apply text-xl;
+  font-weight: 700;
+}
+h3 {
+  @apply text-lg;
+  font-weight: 700;
+}
+p {
+  @apply text-base;
+  font-weight: 400;
+}
+a {
+  @apply text-blue-600 hover:text-blue-800;
+  font-weight: 500;
+}
+button {
+  @apply bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700;
+  font-weight: 500;
+}
+@import "tailwindcss";
+
+/* Preline UI */
+@source "./node_modules/preline/dist/*.js";
+@import "./node_modules/preline/variants.css";
+
+/* Plugins */
+@plugin "@tailwindcss/forms";
+@plugin "tailwindcss/forms";
+@plugin "tailwindcss/line-clamp";
+@plugin "tailwindcss/aspect-ratio";
+@plugin "tailwindcss/typography";
+@plugin "tailwindcss/scrollbar";

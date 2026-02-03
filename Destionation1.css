@@ -1,0 +1,47 @@
+.container25 {
+  display: flex;
+  gap: 70px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 300px;
+}
+.container26 {
+  display: flex;
+  gap: 70px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 150px;
+  margin-bottom: 300px;
+}
+.container27 {
+  display: flex;
+  gap: 70px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 150px;
+  margin-bottom: 300px;
+}
+#b1 {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#b2 {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.card-title {
+  font-size: 24px;
+  font-weight: bold;
+}
+.card-text {
+  font-size: 16px;
+  font-weight: normal;
+}
